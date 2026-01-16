@@ -1,0 +1,8 @@
+{
+  "name": "json-design-lab",
+  "version": "1.0.0",
+  "description": "Generate UI from natural language using json-render, then explore 5 visual variants in an interactive design lab",
+  "author": "chris-donut",
+  "commands": "commands",
+  "skills": "skills"
+}
